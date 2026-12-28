@@ -47,9 +47,9 @@ Currently working as an **Internationalization Project Lead at Handshake AI**, f
 
 ### 🤝 Let's Connect
 
-- LinkedIn: [Your LinkedIn Profile]
-- GitHub: [Your GitHub Profile]
-- Email: [Your Professional Email]
+- LinkedIn: [https://www.linkedin.com/in/jagadish-savanur/-]
+- GitHub: [https://github.com/jagadish-kannada]
+- Email: [jagadish.savanur@gmail.com]
 
 Always interested in collaborating on AI, language technology, localization, and Indic language initiatives.
 
