@@ -43,13 +43,13 @@ Currently working as an **Internationalization Project Lead at Handshake AI**, f
 
 - Kannada – Native
 - English – Professional
-- Hindi – [Add proficiency]
+- Hindi – Communication
 
 ### 🤝 Let's Connect
 
-- LinkedIn: [https://www.linkedin.com/in/jagadish-savanur/-]
-- GitHub: [https://github.com/jagadish-kannada]
-- Email: [jagadish.savanur@gmail.com]
+- LinkedIn: https://www.linkedin.com/in/jagadish-savanur/-
+- GitHub: https://github.com/jagadish-kannada
+- Email: jagadish.savanur@gmail.com
 
 Always interested in collaborating on AI, language technology, localization, and Indic language initiatives.
 
