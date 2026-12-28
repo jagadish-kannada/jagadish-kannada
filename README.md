@@ -1,16 +1,56 @@
-## Hi there 👋
+# Hi, I'm Jagadish 👋
 
-<!--
-**jagadish-kannada/jagadish-kannada** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### AI & Internationalization Project Lead | Localization & Language Technology Specialist
 
-Here are some ideas to get you started:
+I am a language technology professional with 13+ years of experience in localization, linguistic quality assurance, multilingual content operations, and AI-driven language evaluation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently working as an **Internationalization Project Lead at Handshake AI**, focusing on language operations, project delivery, and AI-related language quality initiatives.
+
+### 💼 Professional Expertise
+
+- AI & LLM Language Evaluation
+- Kannada Language Technology
+- Localization & Internationalization (i18n)
+- Linguistic Quality Assurance (LQA)
+- Translation, Editing & MTPE
+- Prompt Engineering
+- Language Data Quality
+- Project & Vendor Management
+- Root Cause Analysis (RCA)
+- Quality Metrics & Process Improvement
+
+### 🛠️ Tools & Technologies
+
+- SDL Trados
+- memoQ
+- Smartcat
+- Xbench
+- Wordbee
+- AI-powered language evaluation workflows
+- Microsoft Excel and reporting tools
+
+### 🚀 Areas of Interest
+
+- Generative AI and Large Language Models
+- Kannada NLP and Indic Language AI
+- AI Training and Evaluation
+- Multilingual AI Applications
+- Machine Translation Quality
+- Language Data Annotation
+- Localization Automation
+
+### 🌍 Languages
+
+- Kannada – Native
+- English – Professional
+- Hindi – [Add proficiency]
+
+### 🤝 Let's Connect
+
+- LinkedIn: [Your LinkedIn Profile]
+- GitHub: [Your GitHub Profile]
+- Email: [Your Professional Email]
+
+Always interested in collaborating on AI, language technology, localization, and Indic language initiatives.
+
+**Building better AI experiences through language and localization.**
